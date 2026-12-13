@@ -30,7 +30,7 @@ function initScene(){
   var fill=new THREE.PointLight(0x7FD1B9,0.9);fill.position.set(-8,-4,6);scene.add(fill);
   var COLS=18,ROWS=10,N=COLS*ROWS;
   var palette=[0xE7E2D0,0x3B5BFF,0xF4B63F,0x7FD1B9,0x1B5A5C];
-  var mesh=new THREE.InstancedMesh(new THREE.BoxGeometry(0.92,0.92,0.14),new THREE.MeshStandardMaterial({roughness:0.38,metalness:0.08}),N);
+  var mat=new THREE.MeshStandardMaterial({roughness:0.38,metalness:0.08});var mesh=new THREE.InstancedMesh(new THREE.BoxGeometry(0.92,0.92,0.14),mat,N);
   var group=new THREE.Group();group.add(mesh);scene.add(group);
   var D=[],c=new THREE.Color(),k=0,i,j;
   for(i=0;i<COLS;i++){for(j=0;j<ROWS;j++){
@@ -71,7 +71,7 @@ function initScene(){
     var ty2=-0.2*(1-pS)+mx*0.25,tx2=0.1*(1-pS)+my*0.18;
     group.rotation.y+=(ty2-group.rotation.y)*0.06;
     group.rotation.x+=(tx2-group.rotation.x)*0.06;
-    renderer.render(scene,camera);
+    mat.color.setScalar(0.45+0.55*pS);renderer.render(scene,camera);
   }
   var running=false,visible=true;
   function loop(t){if(!visible){running=false;return;}draw(t);window.requestAnimationFrame(loop);}
