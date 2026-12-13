@@ -1,80 +1,130 @@
 <!doctype html>
-<html lang="en">
+<html lang='en'>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tessera — Websites for climate tech & edtech</title>
-<meta name="description" content="Fixed-scope, fixed-price websites for climate tech and edtech startups. Live in two weeks.">
-<style>
-:root{--bg:#0b0f0e;--fg:#eef2f0;--mut:#9aa8a2;--card:#121817;--line:#1f2a27;--acc:#5eead4}
-@media(prefers-color-scheme:light){:root{--bg:#f7faf8;--fg:#0e1513;--mut:#52625c;--card:#fff;--line:#dfe7e3;--acc:#0f766e}}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.w{max-width:960px;margin:0 auto;padding:0 20px}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.logo{font-weight:700;letter-spacing:.02em}
-.btn{display:inline-block;background:var(--acc);color:#04201b;padding:12px 20px;border-radius:10px;font-weight:600;text-decoration:none}
-.btn.o{background:none;color:var(--fg);border:1px solid var(--line)}
-h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.1;margin:56px 0 16px;letter-spacing:-.02em}
-h1 em{font-style:normal;color:var(--acc)}
-.lead{color:var(--mut);font-size:1.15rem;max-width:620px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 72px}
-h2{font-size:1.6rem;margin:0 0 20px}
-section{padding:40px 0;border-top:1px solid var(--line)}
-.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.c h3{margin:0 0 8px;font-size:1.1rem}.c p{margin:0;color:var(--mut)}
-.c.f{border-color:var(--acc)}
-.tag{font-size:.75rem;color:var(--acc);text-transform:uppercase;letter-spacing:.08em}
-ul{padding-left:18px;color:var(--mut)}li{margin:6px 0}
-.n{font-size:2rem;color:var(--acc);font-weight:700}
-footer{padding:40px 0;color:var(--mut);font-size:.9rem;border-top:1px solid var(--line)}
-</style>
+<meta charset='utf-8'>
+<meta http-equiv='Content-Security-Policy' content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name='referrer' content='strict-origin-when-cross-origin'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Tessera | Websites for climate tech and edtech startups</title>
+<meta name='description' content='Tessera designs, writes and builds fast, credible websites for climate tech and edtech startups. Fixed scope, fixed price, live in about two weeks.'>
+<meta name='theme-color' content='#0C2B2D'>
+<meta property='og:title' content='Tessera | Websites for climate tech and edtech startups'>
+<meta property='og:description' content='Fixed scope, fixed price, live in about two weeks.'>
+<meta property='og:type' content='website'>
+<link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C2B2D'/%3E%3Crect x='4' y='4' width='11' height='11' fill='%233B5BFF'/%3E%3Crect x='17' y='4' width='11' height='11' fill='%23F4B63F'/%3E%3Crect x='4' y='17' width='11' height='11' fill='%23F4B63F'/%3E%3Crect x='17' y='17' width='11' height='11' fill='%237FD1B9'/%3E%3C/svg%3E">
+<link rel='preconnect' href='https://fonts.googleapis.com'>
+<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap'>
+<link rel='stylesheet' href='assets/styles.css'>
 </head>
-<body>
-<div class="w">
-<nav><span class="logo">◼︎ Tessera</span><a class="btn o" href="#contact">Book a call</a></nav>
-
-<header>
-<h1>Websites that <em>win trust</em> for climate tech &amp; edtech.</h1>
-<p class="lead">Investors, grant bodies and institutional buyers judge you in seconds. We build fast, credible, conversion-ready sites at a fixed scope and a fixed price. Live in two weeks.</p>
-<div class="cta"><a class="btn" href="#contact">Get a fixed quote</a><a class="btn o" href="#offer">See the offer</a></div>
-</header>
-
-<section id="how">
-<h2>How it works</h2>
-<div class="g">
-<div class="c"><div class="n">1</div><h3>Scope call</h3><p>30 minutes. We lock goals, pages and audience. You get a fixed quote within 24 hours.</p></div>
-<div class="c"><div class="n">2</div><h3>Build</h3><p>Strategy, copy and design together, shipped on a modern stack that scores green on Core Web Vitals.</p></div>
-<div class="c"><div class="n">3</div><h3>Launch &amp; iterate</h3><p>Live in about two weeks, then monthly improvements driven by real analytics.</p></div>
+<body id='top'>
+<a class='skip' href='#main'>Skip to content</a>
+<header class='nav'><div class='wrap nav-in'>
+<a class='brand' href='#top' aria-label='Tessera home'><svg width='22' height='22' viewBox='0 0 22 22' aria-hidden='true'><rect width='10' height='10' class='f-lapis'/><rect x='12' width='10' height='10' class='f-saffron'/><rect y='12' width='10' height='10' class='f-saffron'/><rect x='12' y='12' width='10' height='10' class='f-sea'/></svg><span>Tessera</span></a>
+<nav aria-label='Main'><a href='#work'>Work</a><a href='#process'>Process</a><a href='#offer'>Offer</a><a href='#faq'>FAQ</a></nav>
+<a class='btn sm' href='mailto:msizincama40@gmail.com?subject=Website%20project'>Email us</a>
+</div></header>
+<main id='main'>
+<section class='hero' id='hero'><div class='stick'>
+<canvas id='scene' aria-hidden='true'></canvas><div class='shade'></div>
+<div class='wrap hero-copy'>
+<h1><span class='lnw'><span class='ln'>Websites for the teams</span></span><span class='lnw'><span class='ln'>fixing the climate and</span></span><span class='lnw'><span class='ln'>teaching what comes next.</span></span></h1>
+<p class='hero-sub'>Tessera designs, writes and builds fast, credible sites for climate tech and edtech startups. Fixed scope, fixed price, live in about two weeks.</p>
+<div class='btns'><a class='btn' href='mailto:msizincama40@gmail.com?subject=Website%20project&amp;body=Company%3A%0AWhat%20you%20do%3A%0ATimeline%3A'>Email us</a><a class='btn ghost' href='#process'>See how we work</a></div>
 </div>
-</section>
+<div class='hint'><span id='cap'>Scroll to assemble</span><span class='meter'><i id='meter'></i></span></div>
+</div></section>
 
-<section id="offer">
+<section class='sec' id='work'><div class='wrap'>
+<h2>What we would build for you</h2>
+<p class='lead'>Three concept designs. They show our direction and standard, not past clients.</p>
+<div class='work-grid'>
+<figure class='w1'>
+<svg viewBox='0 0 700 440' role='img' aria-labelledby='c1'><title id='c1'>Concept: a carbon capture company homepage with a headline, an emissions trend chart and three metric panels</title>
+<rect class='f-frame' width='700' height='440' rx='16'/><rect class='f-bar' width='700' height='36' rx='16'/><rect class='f-bar' y='20' width='700' height='16'/>
+<circle class='f-lapis' cx='22' cy='18' r='5'/><circle class='f-saffron' cx='40' cy='18' r='5'/><circle class='f-sea' cx='58' cy='18' r='5'/>
+<rect class='f-bone' x='40' y='76' width='290' height='22' rx='4'/><rect class='f-bone' x='40' y='108' width='210' height='22' rx='4'/>
+<rect class='f-mute' x='40' y='148' width='300' height='8' rx='4'/><rect class='f-mute' x='40' y='166' width='250' height='8' rx='4'/>
+<rect class='f-saffron' x='40' y='196' width='124' height='36' rx='18'/>
+<rect class='f-panel' x='380' y='64' width='280' height='180' rx='12'/>
+<path class='f-saffron-a' d='M400 100 L440 112 L480 108 L520 140 L560 150 L600 184 L640 208 L640 228 L400 228Z'/>
+<path class='s-saffron' d='M400 100 L440 112 L480 108 L520 140 L560 150 L600 184 L640 208' fill='none' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/>
+<rect class='f-panel' x='40' y='272' width='180' height='130' rx='12'/><rect class='f-lapis' x='56' y='288' width='40' height='40' rx='6'/><rect class='f-bone' x='56' y='344' width='100' height='14' rx='4'/><rect class='f-mute' x='56' y='368' width='140' height='8' rx='4'/>
+<rect class='f-panel' x='260' y='272' width='180' height='130' rx='12'/><rect class='f-sea' x='276' y='288' width='40' height='40' rx='6'/><rect class='f-bone' x='276' y='344' width='100' height='14' rx='4'/><rect class='f-mute' x='276' y='368' width='140' height='8' rx='4'/>
+<rect class='f-panel' x='480' y='272' width='180' height='130' rx='12'/><rect class='f-saffron' x='496' y='288' width='40' height='40' rx='6'/><rect class='f-bone' x='496' y='344' width='100' height='14' rx='4'/><rect class='f-mute' x='496' y='368' width='140' height='8' rx='4'/>
+</svg>
+<figcaption><b>For a climate hardware company</b><span>Explains hard technology on one screen, with the proof investors look for right under it.</span></figcaption></figure>
+<figure class='w2'>
+<svg viewBox='0 0 500 440' role='img' aria-labelledby='c2'><title id='c2'>Concept: an edtech platform page with a lesson preview, a progress bar and a grid of lesson tiles</title>
+<rect class='f-frame' width='500' height='440' rx='16'/><rect class='f-bar' width='500' height='36' rx='16'/><rect class='f-bar' y='20' width='500' height='16'/>
+<circle class='f-lapis' cx='22' cy='18' r='5'/><circle class='f-saffron' cx='40' cy='18' r='5'/><circle class='f-sea' cx='58' cy='18' r='5'/>
+<rect class='f-panel' x='30' y='64' width='440' height='170' rx='12'/>
+<circle class='f-lapis' cx='100' cy='150' r='34'/><path class='f-bone' d='M91 134 L121 150 L91 166Z'/>
+<rect class='f-bone' x='160' y='116' width='250' height='16' rx='4'/><rect class='f-mute' x='160' y='144' width='200' height='8' rx='4'/>
+<rect class='f-grout' x='160' y='184' width='270' height='10' rx='5'/><rect class='f-sea' x='160' y='184' width='150' height='10' rx='5'/>
+<rect class='f-lapis' x='30' y='254' width='134' height='78' rx='10'/><rect class='f-saffron' x='180' y='254' width='134' height='78' rx='10'/><rect class='f-sea' x='330' y='254' width='134' height='78' rx='10'/>
+<rect class='f-sea' x='30' y='348' width='134' height='78' rx='10'/><rect class='f-lapis' x='180' y='348' width='134' height='78' rx='10'/><rect class='f-saffron' x='330' y='348' width='134' height='78' rx='10'/>
+<rect class='f-grout' x='42' y='268' width='60' height='8' rx='4'/><rect class='f-grout' x='192' y='268' width='60' height='8' rx='4'/><rect class='f-grout' x='342' y='268' width='60' height='8' rx='4'/><rect class='f-grout' x='42' y='362' width='60' height='8' rx='4'/><rect class='f-grout' x='192' y='362' width='60' height='8' rx='4'/><rect class='f-grout' x='342' y='362' width='60' height='8' rx='4'/>
+</svg>
+<figcaption><b>For an edtech platform</b><span>Shows teachers and parents what a lesson looks like before they sign up.</span></figcaption></figure>
+<figure class='w3'>
+<svg viewBox='0 0 1200 420' role='img' aria-labelledby='c3'><title id='c3'>Concept: a funding round page with a milestone timeline and three evidence panels</title>
+<rect class='f-frame' width='1200' height='420' rx='16'/><rect class='f-bar' width='1200' height='36' rx='16'/><rect class='f-bar' y='20' width='1200' height='16'/>
+<circle class='f-lapis' cx='22' cy='18' r='5'/><circle class='f-saffron' cx='40' cy='18' r='5'/><circle class='f-sea' cx='58' cy='18' r='5'/>
+<rect class='f-bone' x='48' y='80' width='360' height='24' rx='4'/><rect class='f-bone' x='48' y='114' width='260' height='24' rx='4'/><rect class='f-mute' x='48' y='156' width='340' height='8' rx='4'/><rect class='f-saffron' x='48' y='186' width='130' height='36' rx='18'/>
+<line class='s-mute' x1='520' y1='120' x2='1150' y2='120' stroke-width='3'/>
+<circle class='f-lapis' cx='540' cy='120' r='12'/><circle class='f-saffron' cx='700' cy='120' r='12'/><circle class='f-sea' cx='860' cy='120' r='12'/><circle class='f-bone' cx='1020' cy='120' r='12'/><circle class='f-mute' cx='1140' cy='120' r='12'/>
+<rect class='f-bone' x='516' y='152' width='64' height='10' rx='4'/><rect class='f-bone' x='676' y='152' width='64' height='10' rx='4'/><rect class='f-bone' x='836' y='152' width='64' height='10' rx='4'/><rect class='f-bone' x='996' y='152' width='64' height='10' rx='4'/>
+<rect class='f-panel' x='48' y='250' width='360' height='140' rx='12'/><rect class='f-lapis' x='48' y='250' width='6' height='140'/><rect class='f-bone' x='76' y='280' width='120' height='20' rx='4'/><rect class='f-mute' x='76' y='316' width='240' height='8' rx='4'/><rect class='f-mute' x='76' y='334' width='200' height='8' rx='4'/>
+<rect class='f-panel' x='436' y='250' width='360' height='140' rx='12'/><rect class='f-saffron' x='436' y='250' width='6' height='140'/><rect class='f-bone' x='464' y='280' width='120' height='20' rx='4'/><rect class='f-mute' x='464' y='316' width='240' height='8' rx='4'/><rect class='f-mute' x='464' y='334' width='200' height='8' rx='4'/>
+<rect class='f-panel' x='824' y='250' width='328' height='140' rx='12'/><rect class='f-sea' x='824' y='250' width='6' height='140'/><rect class='f-bone' x='852' y='280' width='120' height='20' rx='4'/><rect class='f-mute' x='852' y='316' width='220' height='8' rx='4'/><rect class='f-mute' x='852' y='334' width='180' height='8' rx='4'/>
+</svg>
+<figcaption><b>For a grant or funding round</b><span>One page that carries the timeline, the milestones and the numbers a funder checks first.</span></figcaption></figure>
+</div></div></section>
+
+<section class='sec' id='process'><div class='wrap proc'>
+<div class='proc-l'><h2>How a site gets built</h2><p class='lead'>Four steps. You know what happens next at every point.</p>
+<div class='tiles' aria-hidden='true'><i class='tile t1'></i><i class='tile t2'></i><i class='tile t3'></i><i class='tile t4'></i></div></div>
+<div class='proc-r'>
+<div class='step'><h3><span class='num'>1</span>Scope call</h3><p>30 minutes. We agree on the audience, the pages and what the site has to achieve. You get a fixed quote within 24 hours.</p></div>
+<div class='step'><h3><span class='num'>2</span>Positioning and copy</h3><p>We write the words first: what you do, who it is for and why it can be trusted. You review and approve before any design starts.</p></div>
+<div class='step'><h3><span class='num'>3</span>Design and build</h3><p>A static-first build that is fast on a phone and accessible by default, with the 3D and motion your brand can carry.</p></div>
+<div class='step'><h3><span class='num'>4</span>Launch and look after</h3><p>We launch, hand over the content system, and stay on for monthly improvements if you want them.</p></div>
+</div></div></section>
+
+<section class='sec light' id='offer'><div class='wrap'>
 <h2>The offer</h2>
-<div class="g">
-<div class="c f"><span class="tag">Launch package</span><h3>Fixed scope. Fixed price.</h3>
-<ul><li>Up to 5 pages, mobile-first</li><li>Positioning and conversion copy</li><li>Investor / funder-ready credibility layer</li><li>SEO, analytics, forms, CMS handoff</li><li>2 revision rounds, IP is yours on payment</li></ul></div>
-<div class="c"><span class="tag">Growth retainer</span><h3>Monthly iteration.</h3>
-<ul><li>New pages and content each month</li><li>A/B tests and conversion fixes</li><li>Performance and uptime monitoring</li><li>Monthly analytics report</li></ul></div>
+<p class='lead'>Two ways to work with us. Both start with a scope call.</p>
+<div class='rows'>
+<div class='row'><h3>Launch package</h3><ul><li>Up to five pages, mobile first</li><li>Positioning and conversion copy</li><li>Custom design, with 3D and motion where it earns its place</li><li>SEO, analytics you control, content handoff</li><li>Two revision rounds</li></ul><p>One fixed price, agreed after the scope call. Delivered in about two weeks. You own the site when the final invoice is paid.</p></div>
+<div class='row'><h3>Growth retainer</h3><ul><li>New pages and content each month</li><li>Conversion fixes and tests</li><li>Performance and security monitoring</li><li>A short monthly report</li></ul><p>Billed monthly and sized to the hours you choose.</p></div>
 </div>
-</section>
+<div class='safe'><h3>Secure by default</h3><ul><li>Strict content security policy on every page</li><li>HTTPS only</li><li>No third-party trackers or cookies unless you ask for them</li><li>Pinned scripts with integrity checks</li><li>A published security contact</li><li>Edge firewall setup available on your own domain</li></ul></div>
+</div></section>
 
-<section id="who">
-<h2>Who it's for</h2>
-<div class="g">
-<div class="c"><h3>Climate tech</h3><p>Pre-seed to Series A teams that need to explain hard technology simply and credibly.</p></div>
-<div class="c"><h3>Edtech</h3><p>Platforms selling to schools, districts and parents, where trust and clarity close the deal.</p></div>
-</div>
-</section>
+<section class='sec' id='faq'><div class='wrap'>
+<h2>Questions we get asked</h2>
+<div class='faq'>
+<details><summary>How long does a launch take?</summary><div class='ans'>About two weeks from the scope call, as long as your inputs arrive in the first week.</div></details>
+<details><summary>What does fixed price mean?</summary><div class='ans'>We quote after the scope call and the price covers everything in that scope. If something falls outside it, we tell you and quote it before we do any work.</div></details>
+<details><summary>Do you write the copy?</summary><div class='ans'>Yes. Positioning and copy are part of the launch package. You review and approve the words before design begins.</div></details>
+<details><summary>Who owns the website?</summary><div class='ans'>You do. Ownership of the design, code and copy transfers to you when the final invoice is paid.</div></details>
+<details><summary>Can my team edit the site ourselves?</summary><div class='ans'>Yes. We hand over a content system your team can use, with a short walkthrough. Or leave the edits to us on a retainer.</div></details>
+<details><summary>Do you only work with climate tech and edtech?</summary><div class='ans'>That is where we do our best work, so it is where we focus. If you are close to those fields, email us and we will say honestly whether we are a fit.</div></details>
+<details><summary>How secure are the sites you build?</summary><div class='ans'>Every site ships with a strict content security policy, HTTPS only, pinned and integrity-checked scripts, and no third-party trackers by default. A web application firewall sits in front of the site when it runs on your own domain.</div></details>
+<details><summary>How do we start?</summary><div class='ans'>Email us a few lines about what you do and when you need the site. We reply within one business day to book the scope call.</div></details>
+</div></div></section>
 
-<section id="contact">
-<h2>Let's build yours</h2>
-<p class="lead">Tell us what you're building. We reply within one business day.</p>
-<div class="cta" style="margin-bottom:0"><a class="btn" id="mail" href="mailto:msizincama40@gmail.com?subject=Website%20project&body=Company%3A%0AWhat%20you%20do%3A%0ATimeline%3A">Email us</a></div>
-</section>
-
-<footer>© 2026 Tessera. Websites for climate tech &amp; edtech.</footer>
-</div>
+<section class='sec cta'><div class='wrap'>
+<h2>Tell us what you are building.</h2>
+<a class='btn' href='mailto:msizincama40@gmail.com?subject=Website%20project&amp;body=Company%3A%0AWhat%20you%20do%3A%0ATimeline%3A'>Email us</a>
+<p><a class='mail' href='mailto:msizincama40@gmail.com'>msizincama40@gmail.com</a></p>
+</div></section>
+</main>
+<footer><div class='wrap foot'><span>&copy; 2026 Tessera. No cookies. No trackers.</span><span><a href='privacy.html'>Privacy policy</a><a href='.well-known/security.txt'>Security contact</a></span></div></footer>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js' integrity='sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu' crossorigin='anonymous'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js' integrity='sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt' crossorigin='anonymous'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js' integrity='sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d' crossorigin='anonymous'></script>
+<script src='assets/main.js'></script>
 </body>
 </html>

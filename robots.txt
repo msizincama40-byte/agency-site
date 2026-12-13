@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://msizincama40-byte.github.io/agency-site/sitemap.xml
