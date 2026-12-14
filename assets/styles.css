@@ -112,3 +112,21 @@ footer{padding:40px 0;color:var(--mute);font-size:.95rem;border-top:1px solid rg
 .credit{margin-top:18px;font-size:.85rem;color:var(--mute)}
 @media(max-width:760px){.who{grid-template-columns:1fr}}
 .cta{background:linear-gradient(90deg,rgba(7,26,27,.96) 0%,rgba(7,26,27,.78) 100%),url('https://images.pexels.com/photos/4320481/pexels-photo-4320481.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover}
+
+@media(max-width:800px){
+.shade{background:linear-gradient(0deg,rgba(7,26,27,.98) 0%,rgba(7,26,27,.93) 40%,rgba(7,26,27,0) 64%)}
+.hero-copy{bottom:6vh}
+.hero h1{font-size:clamp(1.9rem,8.2vw,2.9rem);margin-bottom:14px}
+.hero-sub{font-size:1rem;margin-bottom:20px}
+.btn{padding:13px 22px}
+.hint{display:none}
+.wrap{padding:0 20px}
+.nav-in{height:58px}
+.sec{padding:64px 0}
+.cta h2{font-size:clamp(2rem,10vw,3rem)}
+.foot{flex-direction:column}.foot a{margin:0 18px 0 0}
+.mail{word-break:break-all}
+}
+@media(max-height:520px){.hero-copy{bottom:3vh}.hero h1{font-size:1.5rem;margin-bottom:8px}.hero-sub{display:none}}
+html,body{overflow-x:hidden}
+img,svg,canvas{max-width:100%}

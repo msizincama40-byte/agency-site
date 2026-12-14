@@ -20,7 +20,7 @@ function initScene(){
   if(!canvas||!window.THREE){root.classList.add('no-webgl');return;}
   var renderer;
   try{renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true});}catch(e){root.classList.add('no-webgl');return;}
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.75));
   renderer.setClearColor(0x000000,0);
   var scene=new THREE.Scene();
   var camera=new THREE.PerspectiveCamera(40,1,0.1,100);
@@ -50,7 +50,7 @@ function initScene(){
     renderer.setSize(w,h,false);
     camera.aspect=w/h;camera.updateProjectionMatrix();
     var visH=2*16*Math.tan(THREE.MathUtils.degToRad(20)),visW=visH*camera.aspect,s,ox=0,oy=0;
-    if(camera.aspect>=1.3){s=0.82;ox=Math.max(0,(visW-COLS*s)/2-0.6);}else{s=Math.min(0.8,0.62*camera.aspect);oy=visH*0.2;}
+    if(camera.aspect>=1.3){s=0.82;ox=Math.max(0,(visW-COLS*s)/2-0.6);}else{s=Math.min(0.8,0.62*camera.aspect);oy=visH*0.27;}
     group.scale.setScalar(s);group.position.set(ox,oy,0);
     draw(performance.now());
   }
