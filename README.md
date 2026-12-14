@@ -1,5 +1,5 @@
-# Omnilabs
+# Omnir Labs
 
-Website for Omnilabs, a studio that builds premium websites for every kind of company.
+Website for Omnir Labs, a studio that builds premium websites for every kind of company.
 
-Static site served from `main` on GitHub Pages.
+Static site served from `main` on GitHub Pages. All fonts, scripts and images are self-hosted.

@@ -1,3 +1,4 @@
 Contact: mailto:msizincama40@gmail.com
-Expires: 2027-12-13T00:00:00.000Z
+Expires: 2027-12-14T00:00:00.000Z
 Preferred-Languages: en
+Canonical: https://msizincama40-byte.github.io/agency-site/.well-known/security.txt
