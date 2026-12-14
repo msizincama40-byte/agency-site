@@ -1,5 +1,5 @@
-# Tessera
+# Omnilabs
 
-Landing page for Tessera, a website agency for climate tech and edtech startups.
+Website for Omnilabs, a studio that builds premium websites for every kind of company.
 
-Static site. Deploys from `main` on Vercel.
+Static site served from `main` on GitHub Pages.
